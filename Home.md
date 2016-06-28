@@ -1,6 +1,6 @@
 Welcome to the buyershow 淘宝买家秀 wiki!
 
-## Issues when install Redis
+## Redis
 
 ### Install redis
 ```
@@ -47,4 +47,10 @@ echo 'sysctl -w net.core.somaxconn=65535' >> /etc/sysctl.conf
 echo never > /sys/kernel/mm/transparent_hugepage/enabled
 echo 'echo never > /sys/kernel/mm/transparent_hugepage/enabled' >> /etc/rc.local
 sysctl -p
+```
+
+### Start in background
+```
+ln -s /usr/local/redis/src/redis-server /usr/local/bin/redis-server
+nohup redis-server &> /var/log/redis.log
 ```
