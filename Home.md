@@ -1,6 +1,14 @@
 Welcome to the buyershow 淘宝买家秀 wiki!
 
 ## Issues when install Redis
+
+### Install redis
+```
+wget http://download.redis.io/releases/redis-3.2.1.tar.gz
+tar xzf redis-3.2.1.tar.gz
+cd redis-3.2.1
+make
+```
 ### Issue 1
 ```
 $ redis-server
